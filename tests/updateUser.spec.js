@@ -10,7 +10,6 @@ test.describe('Update User API Test', () => {
     apiClient = new ApiClient(request);
     apiContext = await apiClient.createContext();
     
-    // Create a user first to update later
     const userData = apiClient.generateUserData();
     const response = await apiClient.createUser(apiContext, userData);
     createdUser = await response.json();

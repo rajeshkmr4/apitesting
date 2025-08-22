@@ -10,7 +10,6 @@ test.describe('Get User Details API Test', () => {
     apiClient = new ApiClient(request);
     apiContext = await apiClient.createContext();
     
-    // Create a user first to get details later
     const userData = apiClient.generateUserData();
     const response = await apiClient.createUser(apiContext, userData);
     createdUser = await response.json();
